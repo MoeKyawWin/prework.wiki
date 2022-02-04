@@ -1,2 +1,9 @@
 Welcome to the prework wiki!
-/Users/moewin/Desktop/Screen Shot 2022-02-03 at 7.59.15 PM.png
+![](https://photos.app.goo.gl/PsBmxDVBfC5yvwaa6)
+
+
+https://photos.app.goo.gl/CDKbeZyB1fTGaHcy9
+
+https://photos.app.goo.gl/NtzShQEgSQEBTxu46
+
+https://photos.app.goo.gl/MM3PZa5xPc5X8KAA7
